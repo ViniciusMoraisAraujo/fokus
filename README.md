@@ -37,7 +37,6 @@ As seguintes tecnologias foram usadas na construção do projeto:
 ## 👨‍💻 Autor
 
 <a href="https://www.linkedin.com/in/vinicius-morais-araujo/">
- <img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/SEU_USER_ID_AQUI?v=4" width="100px;" alt="Foto de Vinicius Morais"/>
  <br />
  <sub><b>Vinicius Morais</b></sub>
 </a>
