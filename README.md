@@ -1,4 +1,4 @@
-# Fokus 🍅
+﻿# Fokus 🍅
 
 ![Status do Projeto](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
 ![Licença](https://img.shields.io/badge/licença-MIT-blue)
@@ -44,3 +44,4 @@ As seguintes tecnologias foram usadas na construção do projeto:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-morais-araujo/)
 
+<!-- sync: repository update -->
